@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="potGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="steamGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circular badge -->
+  <circle cx="32" cy="32" r="30" fill="#241c17" stroke="#ea580c" stroke-width="2"/>
+  
+  <!-- Steam Waves -->
+  <path d="M26 14 C24 10, 28 8, 26 5" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M32 16 C30 11, 34 9, 32 4" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M38 14 C36 10, 40 8, 38 5" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  
+  <!-- Pot Lid Handle -->
+  <ellipse cx="32" cy="20" rx="4" ry="2" fill="#d97706"/>
+  
+  <!-- Pot Lid -->
+  <path d="M18 27 C18 22, 46 22, 46 27 Z" fill="#c2410c"/>
+  
+  <!-- Pot Body (Tajine / Qidra shape) -->
+  <path d="M16 28 L48 28 C46 44, 40 48, 32 48 C24 48, 18 44, 16 28 Z" fill="url(#potGrad)"/>
+  
+  <!-- Handles -->
+  <path d="M14 31 C10 31, 10 37, 14 37" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M50 31 C54 31, 54 37, 50 37" stroke="#d97706" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  
+  <!-- Warm accent shine -->
+  <ellipse cx="32" cy="34" rx="10" ry="3" fill="#f97316" opacity="0.6"/>
+</svg>

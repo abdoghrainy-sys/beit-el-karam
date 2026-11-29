@@ -1,0 +1,23 @@
+{
+  "name": "beit-el-karam-server",
+  "version": "1.0.0",
+  "description": "Backend API for Beit El Karam (بيت الكرم) Egyptian Restaurant",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "seed": "node src/db/runSeed.js"
+  },
+  "keywords": ["restaurant", "egyptian-food", "express", "postgresql", "jwt"],
+  "author": "Beit El Karam Team",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "pg-mem": "^3.0.4"
+  }
+}

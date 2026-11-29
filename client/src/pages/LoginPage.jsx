@@ -23,11 +23,6 @@ export function LoginPage({ onNavigate }) {
     }
   };
 
-  const handleFillDemo = (demoEmail, demoPass) => {
-    setEmail(demoEmail);
-    setPassword(demoPass);
-  };
-
   return (
     <div className="container" style={{ padding: '48px 16px 80px' }}>
       <div className="card" style={{ maxWidth: '440px', margin: '0 auto', padding: '36px 28px' }}>

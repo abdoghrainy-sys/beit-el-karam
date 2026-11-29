@@ -39,41 +39,6 @@ export function LoginPage({ onNavigate }) {
           </p>
         </div>
 
-        {/* Quick Demo Test Buttons */}
-        <div
-          style={{
-            backgroundColor: 'var(--bg-muted)',
-            padding: '12px',
-            borderRadius: 'var(--radius-md)',
-            marginBottom: '20px',
-            fontSize: '0.85rem'
-          }}
-        >
-          <span style={{ fontWeight: 700, display: 'block', marginBottom: '8px', color: 'var(--text-secondary)' }}>
-            💡 بيانات تجريبية سريعة للفحص:
-          </span>
-          <div style={{ display: 'flex', gap: '8px' }}>
-            <button
-              type="button"
-              onClick={() => handleFillDemo('admin@beitelkaram.com', '123456')}
-              className="btn btn-secondary btn-sm"
-              style={{ flex: 1, fontSize: '0.75rem', padding: '4px 8px' }}
-            >
-              <ShieldCheck size={14} color="var(--accent-gold)" />
-              مدير المطعم
-            </button>
-            <button
-              type="button"
-              onClick={() => handleFillDemo('ahmed@gmail.com', '123456')}
-              className="btn btn-secondary btn-sm"
-              style={{ flex: 1, fontSize: '0.75rem', padding: '4px 8px' }}
-            >
-              <User size={14} />
-              عميل تجريبي
-            </button>
-          </div>
-        </div>
-
         {error && (
           <div
             style={{

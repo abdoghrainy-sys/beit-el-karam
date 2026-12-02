@@ -10,6 +10,7 @@
     <meta name="description" content="مطعم بيت الكرم بالتجمع الخامس، شارع التسعين. أشهى طواجن فخار بالسمن البلدي، كشري مخصوص بخلطة سرية، مشويات ضاني ع الفحم، وفطار مصري. اطلب أونلاين دليفري أو احجز طاولتك الآن." />
     <meta name="keywords" content="مطعم مصري, بيت الكرم, التجمع الخامس, شارع التسعين, كشري, مشويات, طواجن, فطار مصري, أكل مصري, دليفري التجمع, حجز مطاعم القاهرة الجديدة" />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://beit-el-karam.vercel.app/" />
     <meta name="theme-color" content="#c2410c" />
     <meta name="format-detection" content="telephone=yes" />
 
@@ -19,6 +20,7 @@
 
     <!-- Open Graph / Facebook / WhatsApp Preview -->
     <meta property="og:type" content="restaurant" />
+    <meta property="og:url" content="https://beit-el-karam.vercel.app/" />
     <meta property="og:locale" content="ar_EG" />
     <meta property="og:site_name" content="بيت الكرم (Beit El Karam)" />
     <meta property="og:title" content="بيت الكرم | أصل الأكل المصري وكرم الضيافة" />
@@ -38,6 +40,41 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Restaurant Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "بيت الكرم (Beit El Karam)",
+        "url": "https://beit-el-karam.vercel.app/",
+        "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&h=630&q=80",
+        "telephone": "+201141857599",
+        "servesCuisine": "Egyptian",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "شارع التسعين، التجمع الخامس",
+          "addressLocality": "القاهرة الجديدة",
+          "addressRegion": "القاهرة",
+          "addressCountry": "EG"
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:00",
+          "closes": "02:00"
+        }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

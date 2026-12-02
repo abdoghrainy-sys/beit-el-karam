@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beit-el-karam.vercel.app/sitemap.xml

@@ -1,4 +1,5 @@
 # 🍽️ بيت الكرم (Beit El Karam) - Full-Stack Architecture Guide
+"Full-stack restaurant website built by Eng. Abdelaziz Ghrainy."
 
 مرحبًا بك في مشروع **بيت الكرم**!  
 هذا الدليل مصمم خصيصاً للمبتدئين لشرح الهيكلية المعمارية (Architecture)، قواعد البيانات (Database Schema)، وتقسيم المجلدات وكيف تتواصل الأجزاء المختلفة للموقع معاً خطوة بخطوة وبطريقة مبسطة جداً.

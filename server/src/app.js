@@ -76,9 +76,4 @@ async function startServer() {
     process.exit(1);
   }
 }
-
-if (require.main === module) {
-  startServer();
-}
-
-module.exports = { app, startServer };
+module.exports = { app };
